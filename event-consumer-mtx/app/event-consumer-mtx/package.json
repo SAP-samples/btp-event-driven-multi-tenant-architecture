@@ -9,7 +9,7 @@
   ],
   "main": "webapp/index.html",
   "dependencies": {
-    "@sap/approuter": "^16.0.0"
+    "@sap/approuter": "^23.5.0"
   },
   "devDependencies": {
     "@sap/ux-ui5-tooling": "1",
